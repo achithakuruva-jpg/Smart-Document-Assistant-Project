@@ -1,0 +1,267 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1e293b;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Header */
+
+.header {
+  background: #123b67;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.header h2 {
+  font-size: 23px;
+}
+
+.header nav {
+  display: flex;
+  gap: 25px;
+}
+
+.header nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.header nav a:hover {
+  color: #7dd3fc;
+}
+
+.login-btn {
+  background: white;
+  color: #123b67;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Welcome Section */
+
+.welcome {
+  text-align: center;
+  padding: 65px 20px;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+}
+
+.welcome h1 {
+  color: #123b67;
+  font-size: 35px;
+  margin-bottom: 18px;
+}
+
+.welcome p {
+  color: #475569;
+  font-size: 17px;
+}
+
+/* Voice Assistant */
+
+.voice-section {
+  background: white;
+  margin: 35px auto;
+  padding: 35px;
+  width: 85%;
+  max-width: 900px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.voice-section h2,
+.documents-section h2,
+.upload-section h2,
+.xerox-section h2 {
+  color: #123b67;
+  margin-bottom: 18px;
+}
+
+.voice-section p {
+  margin-bottom: 20px;
+}
+
+.voice-section input {
+  width: 70%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.voice-btn {
+  display: block;
+  margin: 20px auto;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.voice-btn:hover {
+  background: #1d4ed8;
+}
+
+.command {
+  color: #64748b;
+}
+
+/* Documents Section */
+
+.documents-section {
+  width: 88%;
+  margin: 50px auto;
+}
+
+.documents-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.document-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.document-card {
+  background: white;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-left: 5px solid #2563eb;
+}
+
+.document-card h3 {
+  color: #123b67;
+  margin-bottom: 12px;
+}
+
+.document-card p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.document-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.document-card button:hover {
+  background: #1d4ed8;
+}
+
+/* Upload Section */
+
+.upload-section {
+  background: white;
+  width: 85%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 35px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.upload-section input {
+  display: block;
+  margin: 20px auto;
+}
+
+.upload-section button,
+.xerox-section button {
+  background: #059669;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.upload-section button:hover,
+.xerox-section button:hover {
+  background: #047857;
+}
+
+/* Xerox Section */
+
+.xerox-section {
+  background: white;
+  width: 85%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 35px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.qr-placeholder {
+  margin-top: 25px;
+  padding: 45px;
+  border: 2px dashed #94a3b8;
+  color: #64748b;
+  border-radius: 8px;
+}
+
+/* Footer */
+
+footer {
+  background: #123b67;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  margin-top: 50px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .header nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .welcome h1 {
+    font-size: 26px;
+  }
+
+  .document-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .voice-section input {
+    width: 100%;
+  }
+}
