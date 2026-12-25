@@ -26,7 +26,6 @@ public class UserController {
         this.jwtService = jwtService;
     }
 
-    // Registration API
     @PostMapping("/register")
     public ResponseEntity<String> registerUser(@RequestBody User user) {
 
@@ -42,7 +41,6 @@ public class UserController {
         return ResponseEntity.ok("User registered successfully!");
     }
 
-    // Login API with JWT
     @PostMapping("/login")
     public ResponseEntity<?> loginUser(
             @RequestBody LoginRequest loginRequest) {

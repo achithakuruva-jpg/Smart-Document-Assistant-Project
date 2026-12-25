@@ -21,7 +21,6 @@ public class JwtService {
         return Keys.hmacShaKeyFor(keyBytes);
     }
 
-    // Generate JWT Token
     public String generateToken(String email) {
 
         return Jwts.builder()
@@ -32,7 +31,6 @@ public class JwtService {
                 .compact();
     }
 
-    // Extract Email from Token
     public String extractEmail(String token) {
 
         return Jwts.parser()
@@ -43,7 +41,6 @@ public class JwtService {
                 .getSubject();
     }
 
-    // Validate Token
     public boolean isTokenValid(String token, String email) {
 
         try {

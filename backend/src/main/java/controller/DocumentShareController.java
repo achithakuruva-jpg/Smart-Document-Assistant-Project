@@ -121,8 +121,6 @@ public class DocumentShareController {
             }
 
             StringBuilder pages = new StringBuilder();
-
-            // Corrected page image URL
             for (int i = 0; i < pageCount; i++) {
 
                 pages.append("""

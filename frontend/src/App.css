@@ -14,7 +14,6 @@ body {
   min-height: 100vh;
 }
 
-/* Header */
 
 .header {
   background: #123b67;
@@ -56,7 +55,6 @@ body {
   cursor: pointer;
 }
 
-/* Welcome Section */
 
 .welcome {
   text-align: center;
@@ -75,7 +73,6 @@ body {
   font-size: 17px;
 }
 
-/* Voice Assistant */
 
 .voice-section {
   background: white;
@@ -128,7 +125,6 @@ body {
   color: #64748b;
 }
 
-/* Documents Section */
 
 .documents-section {
   width: 88%;
@@ -177,7 +173,6 @@ body {
   background: #1d4ed8;
 }
 
-/* Upload Section */
 
 .upload-section {
   background: white;
@@ -210,7 +205,6 @@ body {
   background: #047857;
 }
 
-/* Xerox Section */
 
 .xerox-section {
   background: white;
@@ -231,7 +225,6 @@ body {
   border-radius: 8px;
 }
 
-/* Footer */
 
 footer {
   background: #123b67;
@@ -241,7 +234,6 @@ footer {
   margin-top: 50px;
 }
 
-/* Responsive Design */
 
 @media (max-width: 768px) {
   .header {
