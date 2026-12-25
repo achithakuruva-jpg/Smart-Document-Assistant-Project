@@ -78,7 +78,6 @@
             <scope>runtime</scope>
         </dependency>
 
-        <!-- PDF to Image Conversion -->
         <dependency>
             <groupId>org.apache.pdfbox</groupId>
             <artifactId>pdfbox</artifactId>
